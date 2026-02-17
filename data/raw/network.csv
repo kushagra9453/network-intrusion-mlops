@@ -1,0 +1,11 @@
+duration,protocol_type,service,flag,src_bytes,dst_bytes,label
+0,tcp,http,SF,181,5450,normal
+0,udp,domain_u,SF,239,486,normal
+2,tcp,http,SF,235,1337,normal
+0,tcp,ftp_data,SF,219,1337,attack
+3,tcp,smtp,SF,200,420,normal
+1,udp,other,SF,150,0,attack
+2,tcp,http,REJ,300,1000,attack
+0,tcp,http,SF,100,2000,normal
+1,udp,domain_u,SF,220,300,normal
+4,tcp,ftp_data,SF,500,1500,attack

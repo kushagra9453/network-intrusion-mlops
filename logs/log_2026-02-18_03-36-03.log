@@ -1,0 +1,7 @@
+[ 2026-02-18 03:36:03,502 ] root - INFO - Loading configuration file
+[ 2026-02-18 03:36:03,506 ] root - INFO - Configuration loaded successfully
+[ 2026-02-18 03:36:03,506 ] root - INFO - STARTING TRAINING PIPELINE
+[ 2026-02-18 03:36:03,535 ] root - INFO - Model saved at: artifacts\exp_2\model.pkl
+[ 2026-02-18 03:36:03,535 ] root - INFO - Metrics saved at: artifacts\exp_2\metrics.json
+[ 2026-02-18 03:36:03,536 ] root - INFO - Params saved at: artifacts\exp_2\params.json
+[ 2026-02-18 03:36:03,536 ] root - INFO - TRAINING COMPLETED

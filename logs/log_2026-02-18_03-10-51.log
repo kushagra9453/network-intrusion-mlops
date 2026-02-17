@@ -1,0 +1,12 @@
+[ 2026-02-18 03:10:54,866 ] root - INFO - Loading configuration file
+[ 2026-02-18 03:10:54,871 ] root - INFO - Configuration loaded successfully
+[ 2026-02-18 03:10:54,871 ] root - INFO - ETL Pipeline Started
+[ 2026-02-18 03:10:54,871 ] root - INFO - Starting Data Ingestion
+[ 2026-02-18 03:10:54,876 ] root - INFO - Raw data loaded: (10, 7)
+[ 2026-02-18 03:10:54,876 ] root - INFO - Starting Data Validation
+[ 2026-02-18 03:10:54,876 ] root - INFO - Data validation passed
+[ 2026-02-18 03:10:54,877 ] root - INFO - Starting Data Transformation
+[ 2026-02-18 03:10:54,901 ] root - INFO - Data Transformation Completed
+[ 2026-02-18 03:10:54,902 ] root - INFO - Processed data saved at: data/processed/processed.csv
+[ 2026-02-18 03:10:54,902 ] root - INFO - Preprocessor saved at: artifacts/preprocessor.pkl
+[ 2026-02-18 03:10:54,902 ] root - INFO - ETL Pipeline Completed

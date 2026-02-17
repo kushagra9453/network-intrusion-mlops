@@ -1,0 +1,4 @@
+[ 2026-02-18 03:29:09,615 ] root - INFO - Loading configuration file
+[ 2026-02-18 03:29:09,634 ] root - INFO - Configuration loaded successfully
+[ 2026-02-18 03:29:09,634 ] root - INFO - ETL Pipeline Started
+[ 2026-02-18 03:29:09,634 ] root - INFO - Starting Data Ingestion
